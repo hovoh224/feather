@@ -25,7 +25,7 @@ jobs:
           xcodebuild -version
 
       - name: Build
-        run: | 
+        run: |
           make
 
       - name: Upload IPA
