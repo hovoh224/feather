@@ -27,6 +27,11 @@ deps:
 $(PLATFORMS): deps
 	rm -rf _build
 
+	# 薯条签图标：仓库里以 base64 文本存放，编译前解码成 PNG
+	base64 -D -i assets/icon-main.b64 -o "Feather/Resources/Assets.xcassets/AppIcon.appiconset/feather.png"
+	base64 -D -i assets/icon-main.b64 -o "Feather/Resources/Assets.xcassets/AppIcon.appiconset/feather_dark.png"
+	base64 -D -i assets/icon-tint.b64 -o "Feather/Resources/Assets.xcassets/AppIcon.appiconset/feather_tint.png"
+
 	@if [ "$@" = "iphoneos" ]; then \
 		DEST="generic/platform=iOS"; \
 	else \
