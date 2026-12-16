@@ -21,6 +21,7 @@ struct SigningView: View {
 	@State private var _isImagePickerPresenting = false
 	@State private var _isSigning = false
 	@State private var _selectedPhoto: PhotosPickerItem? = nil
+	@State private var _checkItems: [PreSignCheckItem] = []
 	@State var appIcon: UIImage?
 	
 	// MARK: Fetch
@@ -49,6 +50,7 @@ struct SigningView: View {
 			Form {
 				_customizationOptions(for: app)
 				_cert()
+				_preSignChecks()
 				_customizationProperties(for: app)
 				
 				// horrible
@@ -263,6 +265,53 @@ extension SigningView {
 
 // MARK: - Extension: View (import)
 extension SigningView {
+	private func _refreshChecks() {
+		_checkItems = PreSignChecker.run(
+			app: app,
+			cert: _selectedCert(),
+			newBundleID: _temporaryOptions.appIdentifier
+		)
+	}
+
+	@ViewBuilder
+	private func _preSignChecks() -> some View {
+		NBSection("签名前检查") {
+			if _checkItems.isEmpty {
+				Text("正在检查证书和应用是否匹配…")
+					.font(.footnote)
+					.foregroundColor(.secondary)
+			} else {
+				ForEach(Array(_checkItems.enumerated()), id: \.offset) { _, item in
+					HStack(alignment: .top, spacing: 8) {
+						Image(systemName: _checkIcon(for: item.level))
+							.foregroundColor(_checkColor(for: item.level))
+						Text(item.message)
+							.font(.footnote)
+					}
+				}
+			}
+		}
+		.onAppear { _refreshChecks() }
+		.onChange(of: _temporaryCertificate) { _ in _refreshChecks() }
+		.onChange(of: _temporaryOptions.appIdentifier) { _ in _refreshChecks() }
+	}
+
+	private func _checkIcon(for level: PreSignCheckItem.Level) -> String {
+		switch level {
+		case .ok: return "checkmark.circle.fill"
+		case .warn: return "exclamationmark.triangle.fill"
+		case .block: return "xmark.octagon.fill"
+		}
+	}
+
+	private func _checkColor(for level: PreSignCheckItem.Level) -> Color {
+		switch level {
+		case .ok: return .green
+		case .warn: return .orange
+		case .block: return .red
+		}
+	}
+
 	private func _start() {
 		guard
 			_selectedCert() != nil || _temporaryOptions.signingOption != .default
@@ -275,6 +324,25 @@ extension SigningView {
 			return
 		}
 
+		_refreshChecks()
+		let blocks = _checkItems.filter { $0.level == .block }
+		if !blocks.isEmpty {
+			let cancel = UIAlertAction(title: "取消", style: .cancel)
+			let proceed = UIAlertAction(title: "仍然签名", style: .destructive) { _ in
+				self._beginSigning()
+			}
+			UIAlertController.showAlert(
+				title: "签名前检查未通过",
+				message: blocks.map { $0.message }.joined(separator: "\n\n"),
+				actions: [cancel, proceed]
+			)
+			return
+		}
+
+		_beginSigning()
+	}
+
+	private func _beginSigning() {
 		let generator = UIImpactFeedbackGenerator(style: .light)
 		generator.impactOccurred()
 		_isSigning = true

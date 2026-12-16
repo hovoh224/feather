@@ -43,19 +43,19 @@ $(PLATFORMS): deps
 		ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES=NO
 
 	mkdir -p _build/Payload
-	cp -R _build/Applications/*.app _build/Payload/Feather.app
-	chmod -R 0755 _build/Payload/Feather.app
+	cp -R _build/Applications/*.app _build/Payload/ShutiaoSign.app
+	chmod -R 0755 _build/Payload/ShutiaoSign.app
 	@if [ "$@" = "iphoneos" ]; then \
-		codesign --force --sign - --timestamp=none _build/Payload/Feather.app; \
+		codesign --force --sign - --timestamp=none _build/Payload/ShutiaoSign.app; \
 	else \
-		codesign --force --sign - --timestamp=none --entitlements "Feather/Supporting Files/Feather-Catalyst.entitlements" _build/Payload/Feather.app; \
+		codesign --force --sign - --timestamp=none --entitlements "Feather/Supporting Files/Feather-Catalyst.entitlements" _build/Payload/ShutiaoSign.app; \
 	fi;
-	cp deps/* _build/Payload/Feather.app/ || true
+	cp deps/* _build/Payload/ShutiaoSign.app/ || true
 
 	mkdir -p packages
 
 	@if [ "$@" = "iphoneos" ]; then \
-		ditto -c -k --sequesterRsrc --keepParent _build/Payload "packages/Feather.ipa"; \
+		ditto -c -k --sequesterRsrc --keepParent _build/Payload "packages/ShutiaoSign.ipa"; \
 	else \
-		ditto -c -k --sequesterRsrc --keepParent _build/Payload/Feather.app "packages/Feather_Catalyst.zip"; \
+		ditto -c -k --sequesterRsrc --keepParent _build/Payload/ShutiaoSign.app "packages/ShutiaoSign_Catalyst.zip"; \
 	fi
