@@ -11,7 +11,7 @@ env:
 
 jobs:
   build:
-    runs-on: macos-latest
+    runs-on: macos-15
     steps:
       - name: Checkout
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
@@ -20,11 +20,20 @@ jobs:
 
       - name: Prepare dependencies (Xcode)
         run: |
-          sudo xcode-select -s /Applications/Xcode_26.3.0.app
+          XCODE_APP="$(ls -d /Applications/Xcode_26*.app 2>/dev/null | sort -V | tail -1)"
+          if [ -n "$XCODE_APP" ]; then sudo xcode-select -s "$XCODE_APP"; fi
+          xcodebuild -version
 
       - name: Build
-        run: | 
+        run: | 
           make
+
+      - name: Upload IPA
+        uses: actions/upload-artifact@v4
+        with:
+          name: ShutiaoSign-IPA
+          path: packages/*.ipa
+          if-no-files-found: error
 
       - name: Create Release
         if: github.event_name == 'push' && startsWith(github.ref, 'refs/tags/v')
