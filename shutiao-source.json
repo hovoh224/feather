@@ -1,0 +1,719 @@
+{
+ "name": "薯条精选源（偏应用）",
+ "identifier": "com.shutiao.curated",
+ "subtitle": "薯条大王专用：官方直连的应用与工具，2026-12-16 实测",
+ "description": "从 Kevin 开源源与 SideStore 社区源精选的偏应用 App：下载、音乐、阅读、浏览器、代码、虚拟机与模拟器。全部直连作者官方发布。推荐走 LiveContainer 客体安装，不占证书名额。",
+ "iconURL": "https://github.com/KB01111.png",
+ "website": "https://github.com/hovoh224/feather",
+ "sourceURL": "https://raw.githubusercontent.com/hovoh224/feather/main/shutiao-source.json",
+ "tintColor": "#F59E0B",
+ "featuredApps": [
+  "Lolendor.LBox",
+  "org.ipawatch.app",
+  "com.xitrix.iTorrent2",
+  "org.spotube.spotube.Spotube",
+  "app.aidoku.Aidoku",
+  "com.minh-ton.Reynard"
+ ],
+ "apps": [
+  {
+   "name": "LBox",
+   "bundleIdentifier": "Lolendor.LBox",
+   "developerName": "Lolendor",
+   "subtitle": "SwiftUI repo manager for LiveContainer (NEW 2025)",
+   "localizedDescription": "LBox is a native SwiftUI companion for LiveContainer — browse public sources, search and download IPAs, and install or launch apps directly on device with LiveContainer integration. MIT, fully SwiftUI. Pairs with LiveContainer + SideStore. Requires iOS 17.6 or later.",
+   "iconURL": "https://github.com/Lolendor.png",
+   "tintColor": "5856D6",
+   "category": "utilities",
+   "size": 614768,
+   "version": "1.2",
+   "versionDate": "2025-12-08T02:44:20Z",
+   "versionDescription": "LBox upstream release v1.2; embedded app version 1.2. Requires iOS 17.6 or later.",
+   "downloadURL": "https://github.com/Lolendor/LBox/releases/download/v1.2/LBox.ipa",
+   "minOSVersion": "17.6",
+   "versions": [
+    {
+     "version": "1.2",
+     "date": "2025-12-08T02:44:20Z",
+     "size": 614768,
+     "downloadURL": "https://github.com/Lolendor/LBox/releases/download/v1.2/LBox.ipa",
+     "localizedDescription": "LBox upstream release v1.2; embedded app version 1.2. Requires iOS 17.6 or later.",
+     "minOSVersion": "17.6"
+    }
+   ],
+   "appPermissions": {
+    "entitlements": [],
+    "privacy": []
+   },
+   "screenshots": []
+  },
+  {
+   "name": "IPA Watch",
+   "bundleIdentifier": "org.ipawatch.app",
+   "developerName": "Amer Alotaibi",
+   "subtitle": "Track GitHub releases for sideloaded iOS apps",
+   "localizedDescription": "IPA Watch tracks GitHub releases for sideloaded iOS apps and hands IPAs to SideStore, AltStore, Feather or LCSign. Unsigned IPA; sideload/sign it with SideStore, AltStore, Feather or a compatible installer. MIT licensed and open source. Requires iOS 16.0 or later. An optional GitHub token is stored in the Keychain; no signing credentials are requested. The optional Local Network permission is used only for the optional device-pairing/installed-apps scan. The optional beta update-source search contacts the developer's search service (closed backend).",
+   "iconURL": "https://raw.githubusercontent.com/ahalotaibi/IPA-Watch/v1.3.1/ios/Sources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+   "tintColor": "59A6FF",
+   "category": "utilities",
+   "appPermissions": {
+    "entitlements": [],
+    "privacy": []
+   },
+   "screenshots": [],
+   "version": "1.3.6",
+   "versionDate": "2026-12-16T12:15:59Z",
+   "versionDescription": "IPA Watch upstream release v1.3.6; embedded app version 1.3.6. Requires iOS 16.0 or later.",
+   "downloadURL": "https://github.com/ahalotaibi/IPA-Watch/releases/download/v1.3.6/IPA-Watch-1.3.6-unsigned.ipa",
+   "size": 6921220,
+   "minOSVersion": "16.0",
+   "versions": [
+    {
+     "version": "1.3.6",
+     "date": "2026-12-16T12:15:59Z",
+     "size": 6921220,
+     "downloadURL": "https://github.com/ahalotaibi/IPA-Watch/releases/download/v1.3.6/IPA-Watch-1.3.6-unsigned.ipa",
+     "localizedDescription": "IPA Watch upstream release v1.3.6; embedded app version 1.3.6. Requires iOS 16.0 or later.",
+     "minOSVersion": "16.0"
+    },
+    {
+     "version": "1.3.5",
+     "date": "2026-12-15T05:57:07Z",
+     "size": 6871426,
+     "downloadURL": "https://github.com/ahalotaibi/IPA-Watch/releases/download/v1.3.5/IPA-Watch-1.3.5-unsigned.ipa",
+     "localizedDescription": "IPA Watch upstream release v1.3.5; embedded app version 1.3.5. Requires iOS 16.0 or later.",
+     "minOSVersion": "16.0"
+    },
+    {
+     "version": "1.3.4",
+     "date": "2026-12-13T11:28:51Z",
+     "size": 6591045,
+     "downloadURL": "https://github.com/ahalotaibi/IPA-Watch/releases/download/v1.3.4/IPA-Watch-1.3.4-unsigned.ipa",
+     "localizedDescription": "IPA Watch upstream release v1.3.4; embedded app version 1.3.4. Requires iOS 16.0 or later.",
+     "minOSVersion": "16.0"
+    },
+    {
+     "version": "1.3.3",
+     "date": "2026-12-12T11:13:45Z",
+     "size": 6633185,
+     "downloadURL": "https://github.com/ahalotaibi/IPA-Watch/releases/download/v1.3.3/IPA-Watch-1.3.3-unsigned.ipa",
+     "localizedDescription": "IPA Watch upstream release v1.3.3; embedded app version 1.3.3. Requires iOS 16.0 or later.",
+     "minOSVersion": "16.0"
+    }
+   ]
+  },
+  {
+   "name": "iTorrent",
+   "bundleIdentifier": "com.xitrix.iTorrent2",
+   "developerName": "XITRIX",
+   "subtitle": "Torrent client for iOS 16+",
+   "localizedDescription": "Native Swift torrent client with Files integration, magnet links, background downloads, RSS and a media player. MIT licensed. Bundle com.xitrix.iTorrent2. Requires iOS 16 or later.",
+   "iconURL": "https://github.com/XITRIX.png",
+   "tintColor": "34C759",
+   "category": "utilities",
+   "size": 25073464,
+   "version": "2.3.0",
+   "versionDate": "2026-12-01T13:25:01Z",
+   "versionDescription": "iTorrent upstream release v2.3.0-1; embedded app version 2.3.0. Requires iOS 16.0 or later.",
+   "downloadURL": "https://github.com/XITRIX/iTorrent/releases/download/v2.3.0-1/iTorrent.ipa",
+   "minOSVersion": "16.0",
+   "versions": [
+    {
+     "version": "2.3.0",
+     "date": "2026-12-01T13:25:01Z",
+     "size": 25073464,
+     "downloadURL": "https://github.com/XITRIX/iTorrent/releases/download/v2.3.0-1/iTorrent.ipa",
+     "localizedDescription": "iTorrent upstream release v2.3.0-1; embedded app version 2.3.0. Requires iOS 16.0 or later.",
+     "minOSVersion": "16.0"
+    },
+    {
+     "version": "2.2.0",
+     "date": "2026-07-19T09:59:41Z",
+     "size": 24288935,
+     "downloadURL": "https://github.com/XITRIX/iTorrent/releases/download/v2.2.0-1/iTorrent.ipa",
+     "localizedDescription": "Torrent client for iOS 16+ with background downloading.",
+     "minOSVersion": "16.0"
+    }
+   ],
+   "appPermissions": {
+    "entitlements": [],
+    "privacy": []
+   },
+   "screenshots": []
+  },
+  {
+   "name": "Spotube 6",
+   "bundleIdentifier": "org.spotube.spotube.Spotube",
+   "developerName": "Spotube Team",
+   "subtitle": "Open-source music client — current 6.x, iOS 18.2+",
+   "localizedDescription": "Current Spotube 6.x, a Compose Multiplatform rewrite of the open-source music client. Uses a new bundle ID, so it can coexist with legacy Spotube 5. Requires iOS 18.2+. Upstream's IPA embeds app version 1.0, so this listing shows the upstream release version instead. Use only with authorized music sources. AGPL-3.0.",
+   "iconURL": "https://github.com/team-spotube.png",
+   "tintColor": "AF52DE",
+   "category": "music",
+   "size": 47659467,
+   "version": "6.2.0",
+   "versionDate": "2026-12-08T03:28:41Z",
+   "versionDescription": "Spotube 6 upstream release v6.2.0; embedded app version 6.2.0. Requires iOS 15.0 or later.",
+   "downloadURL": "https://github.com/team-spotube/spotube/releases/download/v6.2.0/Spotube-ios.ipa",
+   "minOSVersion": "15.0",
+   "versions": [
+    {
+     "version": "6.2.0",
+     "date": "2026-12-08T03:28:41Z",
+     "size": 47659467,
+     "downloadURL": "https://github.com/team-spotube/spotube/releases/download/v6.2.0/Spotube-ios.ipa",
+     "localizedDescription": "Spotube 6 upstream release v6.2.0; embedded app version 6.2.0. Requires iOS 15.0 or later.",
+     "minOSVersion": "15.0"
+    },
+    {
+     "version": "6.1.0",
+     "date": "2026-12-01T08:58:44Z",
+     "size": 46848748,
+     "downloadURL": "https://github.com/team-spotube/spotube/releases/download/v6.1.0/Spotube-ios.ipa",
+     "localizedDescription": "Spotube 6 upstream release v6.1.0; embedded app version 6.1.0. Requires iOS 18.2 or later.",
+     "minOSVersion": "18.2"
+    },
+    {
+     "version": "6.0.0-beta.0",
+     "date": "2026-10-30T12:01:45Z",
+     "size": 30157790,
+     "downloadURL": "https://github.com/team-spotube/spotube/releases/download/v6.0.0-beta.0/Spotube-ios.ipa",
+     "localizedDescription": "PRE-RELEASE Spotube 6.0.0 beta.0, a major migration from Flutter to Compose Multiplatform. This preview uses a new bundle ID, so it is listed separately from stable Spotube 5.1.2. Requires iOS 18.2 or later. Use only with music sources you are authorized to access.",
+     "minOSVersion": "18.2"
+    }
+   ],
+   "appPermissions": {
+    "entitlements": [],
+    "privacy": []
+   },
+   "screenshots": []
+  },
+  {
+   "name": "Aidoku",
+   "bundleIdentifier": "app.aidoku.Aidoku",
+   "developerName": "Aidoku",
+   "subtitle": "Manga reading app for iOS, iPadOS, and macOS",
+   "localizedDescription": "Manga reading app for iOS, iPadOS, and macOS GitHub discovery signal: 4839 repository stars at addition; this is not a user rating. Automatically discovered using GitHub popularity and recent-activity signals. The package is not security-audited or endorsed; review the upstream project before installing.",
+   "iconURL": "https://github.com/Aidoku.png",
+   "tintColor": "4455AA",
+   "category": "utilities",
+   "appPermissions": {
+    "entitlements": [],
+    "privacy": []
+   },
+   "screenshots": [],
+   "version": "0.9.1",
+   "versionDate": "2026-11-30T19:57:32Z",
+   "versionDescription": "Automatically tracked IPA from Aidoku/Aidoku, upstream release v0.9.1 (embedded app version 0.9.1). Requires iOS 15.0 or later. Automatically discovered; review upstream before installing.",
+   "downloadURL": "https://github.com/Aidoku/Aidoku/releases/download/v0.9.1/Aidoku.ipa",
+   "size": 15039389,
+   "minOSVersion": "15.0",
+   "versions": [
+    {
+     "version": "0.9.1",
+     "date": "2026-11-30T19:57:32Z",
+     "size": 15039389,
+     "downloadURL": "https://github.com/Aidoku/Aidoku/releases/download/v0.9.1/Aidoku.ipa",
+     "localizedDescription": "Automatically tracked IPA from Aidoku/Aidoku, upstream release v0.9.1 (embedded app version 0.9.1). Requires iOS 15.0 or later. Automatically discovered; review upstream before installing.",
+     "minOSVersion": "15.0"
+    }
+   ]
+  },
+  {
+   "name": "Reynard Browser",
+   "bundleIdentifier": "com.minh-ton.Reynard",
+   "developerName": "minh-ton",
+   "subtitle": "Gecko-based browser for iOS 13+",
+   "localizedDescription": "Reynard is a Gecko-based browser for iOS with desktop-class rendering and extension support. Requires iOS 13 or later. The upstream release also includes a jailbroken variant; this catalog links the non-jailbroken Reynard.ipa. GPL-3.0. Direct upstream GitHub release; no repack.",
+   "iconURL": "https://github.com/minh-ton.png",
+   "tintColor": "30D158",
+   "category": "utilities",
+   "appPermissions": {
+    "entitlements": [],
+    "privacy": []
+   },
+   "screenshots": [],
+   "version": "0.25.1",
+   "versionDate": "2026-12-15T15:21:21Z",
+   "versionDescription": "Reynard Browser upstream release 0.25.1; embedded app version 0.25.1. Requires iOS 13.0 or later.",
+   "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.25.1/Reynard.ipa",
+   "size": 111138226,
+   "minOSVersion": "13.0",
+   "versions": [
+    {
+     "version": "0.25.1",
+     "date": "2026-12-15T15:21:21Z",
+     "size": 111138226,
+     "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.25.1/Reynard.ipa",
+     "localizedDescription": "Reynard Browser upstream release 0.25.1; embedded app version 0.25.1. Requires iOS 13.0 or later.",
+     "minOSVersion": "13.0"
+    },
+    {
+     "version": "0.25.0",
+     "date": "2026-12-13T09:56:25Z",
+     "size": 111142431,
+     "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.25.0/Reynard.ipa",
+     "localizedDescription": "Reynard Browser upstream release 0.25.0; embedded app version 0.25.0. Requires iOS 13.0 or later.",
+     "minOSVersion": "13.0"
+    },
+    {
+     "version": "0.24.3",
+     "date": "2026-12-06T23:57:57Z",
+     "size": 115436079,
+     "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.24.3/Reynard.ipa",
+     "localizedDescription": "Reynard Browser upstream release 0.24.3; embedded app version 0.24.3. Requires iOS 13.0 or later.",
+     "minOSVersion": "13.0"
+    },
+    {
+     "version": "0.24.2",
+     "date": "2026-12-06T10:07:14Z",
+     "size": 115436884,
+     "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.24.2/Reynard.ipa",
+     "localizedDescription": "Reynard Browser upstream release 0.24.2; embedded app version 0.24.2. Requires iOS 13.0 or later.",
+     "minOSVersion": "13.0"
+    },
+    {
+     "version": "0.23.3",
+     "date": "2026-11-29T13:40:49Z",
+     "size": 115468532,
+     "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.23.3/Reynard.ipa",
+     "localizedDescription": "Reynard Browser upstream release 0.23.3; embedded app version 0.23.3. Requires iOS 13.0 or later.",
+     "minOSVersion": "13.0"
+    }
+   ]
+  },
+  {
+   "name": "Code App",
+   "bundleIdentifier": "thebaselab.VS-Code",
+   "developerName": "thebaselab",
+   "subtitle": "VS Code-style editor, terminal and runtimes for iPad/iPhone",
+   "localizedDescription": "Code App is a full code editor for iOS and iPadOS with syntax highlighting, local files, Git, a terminal and language runtimes in a VS Code-like interface. Requires iOS 16 or later; the IPA is about 369 MB. MIT. Direct upstream GitHub release; no repack.",
+   "iconURL": "https://github.com/thebaselab.png",
+   "tintColor": "007ACC",
+   "category": "developer",
+   "appPermissions": {
+    "entitlements": [],
+    "privacy": []
+   },
+   "screenshots": [],
+   "version": "1.12.4",
+   "versionDate": "2026-11-23T10:08:11Z",
+   "versionDescription": "Code App upstream release 1.12.4; embedded app version 1.12.4. Requires iOS 16.0 or later.",
+   "downloadURL": "https://github.com/thebaselab/codeapp/releases/download/1.12.4/Code.ipa",
+   "size": 386723038,
+   "minOSVersion": "16.0",
+   "versions": [
+    {
+     "version": "1.12.4",
+     "date": "2026-11-23T10:08:11Z",
+     "size": 386723038,
+     "downloadURL": "https://github.com/thebaselab/codeapp/releases/download/1.12.4/Code.ipa",
+     "localizedDescription": "Code App upstream release 1.12.4; embedded app version 1.12.4. Requires iOS 16.0 or later.",
+     "minOSVersion": "16.0"
+    }
+   ]
+  },
+  {
+   "name": "iSH",
+   "bundleIdentifier": "app.ish.iSH",
+   "developerName": "ish-app (TBL)",
+   "subtitle": "Linux shell on iOS - Alpine via usermode x86 emulation",
+   "localizedDescription": "Alpine Linux shell for iOS. This is the latest official iSH IPA found, an automated pre-release build, not a stable release. It may contain development bugs. Requires iOS 11 or later.",
+   "iconURL": "https://github.com/ish-app.png",
+   "tintColor": "000000",
+   "category": "utilities",
+   "size": 4602446,
+   "version": "1.3.3",
+   "versionDate": "2026-08-22T06:20:16Z",
+   "versionDescription": "iSH upstream release builds/813; embedded app version 1.3.3. Requires iOS 11.0 or later.",
+   "downloadURL": "https://github.com/ish-app/ish/releases/download/builds/813/iSH.ipa",
+   "minOSVersion": "11.0",
+   "versions": [
+    {
+     "version": "1.3.3",
+     "date": "2026-08-22T06:20:16Z",
+     "size": 4602446,
+     "downloadURL": "https://github.com/ish-app/ish/releases/download/builds/813/iSH.ipa",
+     "localizedDescription": "iSH upstream release builds/813; embedded app version 1.3.3. Requires iOS 11.0 or later.",
+     "minOSVersion": "11.0"
+    }
+   ],
+   "appPermissions": {
+    "entitlements": [],
+    "privacy": []
+   },
+   "screenshots": []
+  },
+  {
+   "name": "UTM SE",
+   "bundleIdentifier": "com.utmapp.UTM-SE",
+   "developerName": "UTM Team (osy)",
+   "subtitle": "UTM Slow Edition — no JIT required, App Store compliant",
+   "localizedDescription": "UTM Slow Edition runs virtual machines without JIT or a hypervisor. It is slower than the HV build but does not need a JIT enabler. Requires iOS 15 or later.",
+   "iconURL": "https://github.com/utmapp.png",
+   "tintColor": "FF9500",
+   "category": "utilities",
+   "size": 237418770,
+   "version": "5.0.9",
+   "versionDate": "2026-11-18T10:11:45Z",
+   "versionDescription": "UTM SE upstream release v5.0.9-2; embedded app version 5.0.9. Requires iOS 15.0 or later.",
+   "downloadURL": "https://github.com/utmapp/UTM/releases/download/v5.0.9-2/UTM-SE.ipa",
+   "minOSVersion": "15.0",
+   "versions": [
+    {
+     "version": "5.0.9",
+     "date": "2026-11-18T10:11:45Z",
+     "size": 237418770,
+     "downloadURL": "https://github.com/utmapp/UTM/releases/download/v5.0.9-2/UTM-SE.ipa",
+     "localizedDescription": "UTM SE upstream release v5.0.9-2; embedded app version 5.0.9. Requires iOS 15.0 or later.",
+     "minOSVersion": "15.0"
+    },
+    {
+     "version": "5.0.8",
+     "date": "2026-10-17T02:44:56Z",
+     "size": 237108214,
+     "downloadURL": "https://github.com/utmapp/UTM/releases/download/v5.0.8/UTM-SE.ipa",
+     "localizedDescription": "UTM Slow Edition runs virtual machines without JIT or a hypervisor. UTM SE 5.0.8 requires iOS 15 or later; it is slower than the HV build but does not need a JIT enabler.",
+     "minOSVersion": "15.0"
+    }
+   ],
+   "appPermissions": {
+    "entitlements": [],
+    "privacy": []
+   },
+   "screenshots": []
+  },
+  {
+   "name": "PPSSPP",
+   "bundleIdentifier": "org.ppsspp.ppsspp",
+   "developerName": "Henrik Rydgard",
+   "subtitle": "PSP emulator (iOS, Android, Desktop)",
+   "localizedDescription": "The premiere PSP emulator — play your PSP ISOs on iOS with Vulkan/Metal, save states, networking and cheats. GPL-2.0+. Bundle ID org.ppsspp.ppsspp verified from the IPA. Requires iOS 11 or later.",
+   "iconURL": "https://github.com/hrydgard.png",
+   "tintColor": "1ABC9C",
+   "category": "games",
+   "size": 20422762,
+   "version": "20000.0.0",
+   "versionDate": "2026-12-09T14:05:46Z",
+   "versionDescription": "PPSSPP upstream release v2.0; embedded app version 20000.0.0. Requires iOS 15.0 or later.",
+   "downloadURL": "https://github.com/hrydgard/ppsspp/releases/download/v2.0/PPSSPP-iOS-v2.0.ipa",
+   "minOSVersion": "15.0",
+   "versions": [
+    {
+     "version": "20000.0.0",
+     "date": "2026-12-09T14:05:46Z",
+     "size": 20422762,
+     "downloadURL": "https://github.com/hrydgard/ppsspp/releases/download/v2.0/PPSSPP-iOS-v2.0.ipa",
+     "localizedDescription": "PPSSPP upstream release v2.0; embedded app version 20000.0.0. Requires iOS 15.0 or later.",
+     "minOSVersion": "15.0"
+    },
+    {
+     "version": "1.20.4",
+     "date": "2026-05-16T12:42:59Z",
+     "size": 31124277,
+     "downloadURL": "https://github.com/hrydgard/ppsspp/releases/download/v1.20.4/PPSSPP-iOS-v1.20.4.ipa",
+     "localizedDescription": "PPSSPP upstream release v1.20.4; embedded app version 1.20.4. Requires iOS 11.0 or later.",
+     "minOSVersion": "11.0"
+    }
+   ],
+   "appPermissions": {
+    "entitlements": [],
+    "privacy": []
+   },
+   "screenshots": []
+  },
+  {
+   "name": "Yattee",
+   "bundleIdentifier": "stream.yattee.app",
+   "developerName": "yattee",
+   "subtitle": "Privacy YouTube frontend for iOS/tvOS/macOS (AGPL)",
+   "localizedDescription": "Privacy-focused YouTube player for iOS with Invidious/Piped support. This is a 2.0.0 beta, not a stable release; it requires iOS 18 or later and may contain bugs.",
+   "iconURL": "https://github.com/yattee.png",
+   "tintColor": "FF375F",
+   "category": "entertainment",
+   "size": 39795855,
+   "version": "2.0.0-beta.278",
+   "versionDate": "2026-10-31T19:49:13Z",
+   "versionDescription": "Yattee upstream release 2.0.0-beta.278; embedded app version 2.0.0-beta.278. Requires iOS 18.0 or later.",
+   "downloadURL": "https://github.com/yattee/yattee/releases/download/2.0.0-beta.278/Yattee-2.0.0-iOS.ipa",
+   "minOSVersion": "18.0",
+   "versions": [
+    {
+     "version": "2.0.0-beta.278",
+     "date": "2026-10-31T19:49:13Z",
+     "size": 39795855,
+     "downloadURL": "https://github.com/yattee/yattee/releases/download/2.0.0-beta.278/Yattee-2.0.0-iOS.ipa",
+     "localizedDescription": "Yattee upstream release 2.0.0-beta.278; embedded app version 2.0.0-beta.278. Requires iOS 18.0 or later.",
+     "minOSVersion": "18.0"
+    }
+   ],
+   "appPermissions": {
+    "entitlements": [],
+    "privacy": []
+   },
+   "screenshots": []
+  },
+  {
+   "name": "Paperback",
+   "bundleIdentifier": "dev.faizandurrani.moe.paperback.app",
+   "developerName": "Paperback-iOS",
+   "subtitle": "Manga reader — extensions, tracking & downloads",
+   "localizedDescription": "Paperback is a modern SwiftUI manga/comic reader for iOS with extension-based sources, library tracking, offline downloads and reader customisation. The go-to open-source Tachiyomi-style app for iOS. Requires iOS 13 or later.",
+   "iconURL": "https://github.com/Paperback-iOS.png",
+   "tintColor": "FF9F0A",
+   "category": "books",
+   "size": 13597210,
+   "version": "0.8.11",
+   "versionDate": "2025-05-20T13:56:35Z",
+   "versionDescription": "Paperback upstream release v0.8.11-r2; embedded app version 0.8.11. Requires iOS 13.0 or later.",
+   "downloadURL": "https://github.com/Paperback-iOS/app/releases/download/v0.8.11-r2/Paperback.ipa",
+   "minOSVersion": "13.0",
+   "versions": [
+    {
+     "version": "0.8.11",
+     "date": "2025-05-20T13:56:35Z",
+     "size": 13597210,
+     "downloadURL": "https://github.com/Paperback-iOS/app/releases/download/v0.8.11-r2/Paperback.ipa",
+     "localizedDescription": "Paperback upstream release v0.8.11-r2; embedded app version 0.8.11. Requires iOS 13.0 or later.",
+     "minOSVersion": "13.0"
+    },
+    {
+     "version": "0.8.11-r2",
+     "date": "2025-05-20T13:56:35Z",
+     "size": 13597210,
+     "downloadURL": "https://github.com/Paperback-iOS/app/releases/download/v0.8.11-r2/Paperback.ipa",
+     "localizedDescription": "Manga reader with extensions — track, download and read offline.",
+     "minOSVersion": "15.0"
+    }
+   ],
+   "appPermissions": {
+    "entitlements": [],
+    "privacy": []
+   },
+   "screenshots": []
+  },
+  {
+   "name": "MusicDL",
+   "bundleIdentifier": "com.guohuiyuan.musicdl",
+   "developerName": "guohuiyuan",
+   "subtitle": "Multi-source music search and download app",
+   "localizedDescription": "MusicDL is a cross-platform music search and download app with an unsigned iOS IPA for self-signing. Use it only to access content you are authorized to download. GitHub discovery signal: 6,985 repository stars at addition; this is not a user rating. Automatically discovered; the package is not security-audited or endorsed. Review the upstream project before installing.",
+   "iconURL": "https://raw.githubusercontent.com/guohuiyuan/go-music-dl/main/internal/web/templates/static/images/icon.png",
+   "tintColor": "4455AA",
+   "category": "entertainment",
+   "appPermissions": {
+    "entitlements": [],
+    "privacy": []
+   },
+   "screenshots": [],
+   "version": "1.1.10",
+   "versionDate": "2026-12-15T14:18:09Z",
+   "versionDescription": "Automatically tracked IPA from guohuiyuan/go-music-dl, upstream release v1.1.10 (embedded app version 1.1.10). Requires iOS 13.0 or later.",
+   "downloadURL": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.10/music-dl-ios-unsigned.ipa",
+   "size": 15638047,
+   "minOSVersion": "13.0",
+   "versions": [
+    {
+     "version": "1.1.10",
+     "date": "2026-12-15T14:18:09Z",
+     "size": 15638047,
+     "downloadURL": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.10/music-dl-ios-unsigned.ipa",
+     "localizedDescription": "Automatically tracked IPA from guohuiyuan/go-music-dl, upstream release v1.1.10 (embedded app version 1.1.10). Requires iOS 13.0 or later.",
+     "minOSVersion": "13.0"
+    },
+    {
+     "version": "1.0.0",
+     "date": "2026-12-14T02:23:11Z",
+     "size": 15612406,
+     "downloadURL": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.10/music-dl-ios-unsigned.ipa",
+     "localizedDescription": "Automatically tracked IPA from guohuiyuan/go-music-dl, upstream release v1.1.10 (embedded app version 1.0.0). Requires iOS 13.0 or later.",
+     "minOSVersion": "13.0"
+    }
+   ]
+  },
+  {
+   "name": "StikDebug",
+   "bundleIdentifier": "com.stik.stikdebug",
+   "developerName": "StiKDebug (StikDebug)",
+   "subtitle": "On-device debugger & JIT enabler for iOS 17.4+",
+   "localizedDescription": "On-device debugger and JIT enabler for iOS 17.4+. Adds pairing-file creation and management for this device and external devices, including Apple TV. Requires iOS 17.4 or later.",
+   "iconURL": "https://github.com/StiKDebug.png",
+   "tintColor": "FF2D55",
+   "category": "developer",
+   "size": 17399661,
+   "version": "3.4.0",
+   "versionDate": "2026-12-16T06:09:21Z",
+   "versionDescription": "StikDebug upstream release 3.4.0; embedded app version 3.4.0. Requires iOS 17.4 or later.",
+   "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.4.0/StikDebug-3.4.0.ipa",
+   "minOSVersion": "17.4",
+   "versions": [
+    {
+     "version": "3.4.0",
+     "date": "2026-12-16T06:09:21Z",
+     "size": 17399661,
+     "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.4.0/StikDebug-3.4.0.ipa",
+     "localizedDescription": "StikDebug upstream release 3.4.0; embedded app version 3.4.0. Requires iOS 17.4 or later.",
+     "minOSVersion": "17.4"
+    },
+    {
+     "version": "3.3.0",
+     "date": "2026-12-10T01:28:35Z",
+     "size": 17353262,
+     "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.3.0/StikDebug-3.3.0.ipa",
+     "localizedDescription": "StikDebug upstream release 3.3.0; embedded app version 3.3.0. Requires iOS 17.4 or later.",
+     "minOSVersion": "17.4"
+    },
+    {
+     "version": "3.2.2",
+     "date": "2026-11-08T22:07:37Z",
+     "size": 16924687,
+     "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.2.2/StikDebug-3.2.2.ipa",
+     "localizedDescription": "StikDebug upstream release 3.2.2; embedded app version 3.2.2. Requires iOS 17.4 or later.",
+     "minOSVersion": "17.4"
+    },
+    {
+     "version": "3.2.0",
+     "date": "2026-10-30T03:02:00Z",
+     "size": 16818331,
+     "downloadURL": "https://github.com/StiKDebug/StikDebug/releases/download/3.2.0/StikDebug-3.2.0.ipa",
+     "localizedDescription": "On-device debugger and JIT enabler for iOS 17.4+. Version 3.2.0 adds pairing-file creation and management for this device and external devices, including Apple TV.",
+     "minOSVersion": "17.4"
+    }
+   ],
+   "appPermissions": {
+    "entitlements": [],
+    "privacy": []
+   },
+   "screenshots": []
+  },
+  {
+   "name": "StikNES",
+   "bundleIdentifier": "com.stik.StikNES",
+   "developerName": "StikNES Team",
+   "version": "5.2",
+   "versionDate": "2025-02-22T21:37:29-05:00",
+   "versionDescription": "StikNES Comes to Sidestore!",
+   "downloadURL": "https://github.com/StikEMU/StikNES-2.0/releases/download/v2.0.2/StikNES.ipa",
+   "localizedDescription": "StikNES is a SwiftUI-based NES emulator designed for iOS devices. It leverages the power of SwiftUI to deliver a clean, modern interface while emulating the classic NES gaming experience using the nes-rust library.",
+   "iconURL": "https://github.com/StikEMU/StikNES-Site/blob/main/Website/logo.png?raw=true",
+   "tintColor": "293B45",
+   "size": 490000,
+   "screenshotURLs": [
+    "https://github.com/StikEMU/StikNES-Site/blob/main/Website/screenshot1.png?raw=true",
+    "https://github.com/StikEMU/StikNES-Site/blob/main/Website/screenshot2.png?raw=true",
+    "https://github.com/StikEMU/StikNES-Site/blob/main/Website/screenshot3.png?raw=true"
+   ],
+   "appPermissions": {
+    "entitlements": [
+     "com.apple.developer.sustained-execution",
+     "com.apple.developer.kernel.extended-virtual-addressing",
+     "com.apple.developer.kernel.increased-memory-limit"
+    ],
+    "privacy": {
+     "NSPhotoLibraryAddUsageDescription": "The guest app is requesting for this permission.",
+     "NSPhotoLibraryUsageDescription": "The guest app is requesting for this permission."
+    }
+   },
+   "subtitle": "SwiftUI NES Emulator for iOS",
+   "absoluteVersion": "5.2",
+   "appID": "com.stik.StikNES",
+   "versions": [
+    {
+     "version": "5.2",
+     "date": "2025-02-22T21:37:29-05:00",
+     "downloadURL": "https://github.com/StikEMU/StikNES-2.0/releases/download/v2.0.2/StikNES.ipa",
+     "localizedDescription": "StikNES Comes to Sidestore!",
+     "size": 490000,
+     "absoluteVersion": "5.2"
+    }
+   ]
+  },
+  {
+   "name": "ScummVM",
+   "bundleIdentifier": "org.scummvm.scummvm",
+   "developerName": "ScummVM Team",
+   "subtitle": "Point and click adventures.",
+   "version": "2.6.0",
+   "versionDate": "2022-07-25",
+   "versionDescription": "Bug fixes.",
+   "downloadURL": "https://downloads.scummvm.org/frs/scummvm/2.6.0/scummvm-2.6.0-ios.ipa",
+   "localizedDescription": "ScummVM is a program which allows you to run certain classic graphical point-and-click adventure games and role-playing games, provided you already have their data files. The clever part about this: ScummVM just replaces the executables shipped with the games, allowing you to play them on systems for which they were never designed!\n\nScummVM supports a huge library of adventures with over 250 games in total. It supports many classics published by legendary studios like LucasArts, Sierra On-Line, Revolution Software, Cyan, Inc. and Westwood Studios. Next to ground-breaking titles like the Monkey Island series, Broken Sword, Myst, Blade Runner and countless other games you will find some really obscure adventures and truly hidden gems to explore.",
+   "iconURL": "https://i.imgur.com/sSQhbwJ.png",
+   "tintColor": "#bf6a27",
+   "size": 92033520,
+   "screenshotURLs": [
+    "https://i.imgur.com/7BHTMT0.png",
+    "https://i.imgur.com/Fp24Isf.png",
+    "https://i.imgur.com/vD3UJfE.png"
+   ],
+   "versions": [
+    {
+     "version": "2.6.0",
+     "date": "2022-07-25",
+     "downloadURL": "https://downloads.scummvm.org/frs/scummvm/2.6.0/scummvm-2.6.0-ios.ipa",
+     "localizedDescription": "Bug fixes.",
+     "size": 92033520
+    },
+    {
+     "version": "2.2.0",
+     "date": "2020-09-13",
+     "downloadURL": "https://github.com/QuarkSources/quarksources.github.io/releases/download/v1.0/ScummVM.ipa",
+     "localizedDescription": "Bug fixes.",
+     "size": 57222372
+    }
+   ],
+   "appID": "org.scummvm.scummvm"
+  },
+  {
+   "name": "Play!",
+   "bundleIdentifier": "com.virtualapplications.play",
+   "appID": "com.virtualapplications.play",
+   "developerName": "Jean-Philip Desjardins",
+   "subtitle": "PlayStation 2 Games on iOS.",
+   "version": "0.58-8-g70a126e3",
+   "versionDate": "2023-01-10",
+   "versionDescription": "Update submodules. [70a126e3]",
+   "downloadURL": "https://s3.us-east-2.amazonaws.com/playbuilds/70a126e3/Play.ipa",
+   "localizedDescription": "Play! is a portable PlayStation2 emulator. The focus of the project is on making PlayStation2 emulation easy and accessible. Just pop in your favorite game's disc and have fun!\n\n• No BIOS required. Play! is an high-level emulator.\n• Easy configuration. No custom settings to fix specific games.\n• Available on many platforms, making sure the experience is the same quality everywhere.",
+   "iconURL": "https://i.imgur.com/NOi1cdl.png",
+   "tintColor": "#5f5fff",
+   "size": 33200000,
+   "screenshotURLs": [
+    "https://user-images.githubusercontent.com/64176728/209461585-74b856e0-ae30-41be-91ce-d3eb262be260.png",
+    "https://user-images.githubusercontent.com/64176728/209461763-c122f9f6-5103-4c59-b730-0e5b34b5937b.png",
+    "https://user-images.githubusercontent.com/64176728/209461593-f771a49d-a44d-4d9c-8bb7-dfab48c5dd25.png"
+   ],
+   "versions": [
+    {
+     "version": "0.58-8-g70a126e3",
+     "date": "2023-01-10",
+     "downloadURL": "https://s3.us-east-2.amazonaws.com/playbuilds/70a126e3/Play.ipa",
+     "localizedDescription": "Update submodules. [70a126e3]",
+     "size": 33200000
+    },
+    {
+     "version": "0.58-7-gdf46379d",
+     "date": "2023-01-03",
+     "downloadURL": "https://s3.us-east-2.amazonaws.com/playbuilds/df46379d/Play.ipa",
+     "localizedDescription": "Add copy Qt DLL phase. [df46379d]",
+     "size": 33200000
+    },
+    {
+     "version": "0.57-22-g1126c39c",
+     "date": "2022-10-17",
+     "downloadURL": "https://s3.us-east-2.amazonaws.com/playbuilds/1126c39c/Play.ipa",
+     "localizedDescription": "Bug fixes and improvements.",
+     "size": 13371703
+    },
+    {
+     "version": "0.5",
+     "date": "2022-03-07",
+     "downloadURL": "https://github.com/QuarkSources/quarksources.github.io/releases/download/v1.0/Play.ipa",
+     "localizedDescription": "Bug fixes.",
+     "size": 12346902
+    }
+   ]
+  }
+ ],
+ "news": []
+}
